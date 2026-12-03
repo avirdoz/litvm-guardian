@@ -1,0 +1,8 @@
+/worktrees/
+/out/
+/cache/
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+*.db-wal
