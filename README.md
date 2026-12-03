@@ -47,7 +47,7 @@ Run the entire offline test suite in under 5 seconds with zero external package 
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/<org>/litvm-guardian.git
+git clone https://github.com/avirdoz/litvm-guardian.git
 cd litvm-guardian
 
 # 2. Run the 20-test Python standard library suite (0 external network)
